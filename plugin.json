@@ -1,0 +1,71 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "email": "artembik32@gmail.com",
+    "name": "\u0410\u0440\u0442\u0451\u043c"
+  },
+  "description": "Bilingual English\u2013Russian knowledge base for aim training, mechanics, sensitivity, ergonomics, performance psychology, lifestyle habits, sleep, exercise, and focus.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [],
+        "category": "Education",
+        "defaultPrompt": [
+          "\u041e\u0431\u044a\u044f\u0441\u043d\u0438 \u043e\u0441\u043d\u043e\u0432\u044b Aim Training \u0438 \u043e\u0433\u0440\u0430\u043d\u0438\u0447\u0435\u043d\u0438\u044f Skill Transfer.",
+          "\u041f\u043e\u043c\u043e\u0433\u0438 \u0432\u044b\u0431\u0440\u0430\u0442\u044c \u0441\u0446\u0435\u043d\u0430\u0440\u0438\u0438 \u0434\u043b\u044f \u0440\u0430\u0437\u0432\u0438\u0442\u0438\u044f \u043a\u043e\u043d\u043a\u0440\u0435\u0442\u043d\u043e\u0439 \u043a\u0430\u0442\u0435\u0433\u043e\u0440\u0438\u0438 \u0430\u0438\u043c\u0430.",
+          "\u041e\u0431\u044a\u044f\u0441\u043d\u0438 \u0440\u0430\u0437\u043d\u0438\u0446\u0443 \u043c\u0435\u0436\u0434\u0443 Clicking, Tracking, Switching \u0438 Strafe Aiming.",
+          "\u041f\u043e\u043c\u043e\u0433\u0438 \u043e\u0446\u0435\u043d\u0438\u0442\u044c \u0442\u0440\u0435\u043d\u0438\u0440\u043e\u0432\u043e\u0447\u043d\u044b\u0439 \u043f\u043b\u0430\u043d \u0441 \u0443\u0447\u0451\u0442\u043e\u043c \u0432\u043e\u0441\u0441\u0442\u0430\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u044f \u0438 \u044d\u0440\u0433\u043e\u043d\u043e\u043c\u0438\u043a\u0438."
+        ],
+        "developerName": "\u0410\u0440\u0442\u0451\u043c",
+        "displayName": "Aimer Knowledge Base",
+        "longDescription": "A bilingual English\u2013Russian reference covering aim training, skill transfer, mechanics, sensitivity, benchmarks, ergonomics, competitive mindset, lifestyle habits, sleep, exercise, nutrition literacy, and focus.",
+        "shortDescription": "Aimer terms, aim training and mechanics"
+      }
+    }
+  },
+  "keywords": [
+    "aim training",
+    "aimer",
+    "KovaaK's",
+    "Aim Lab",
+    "Voltaic",
+    "glossary",
+    "sensitivity",
+    "mouse control",
+    "motor learning",
+    "adaptability",
+    "growth mindset",
+    "competitive mindset",
+    "performance psychology",
+    "flow state",
+    "tilt",
+    "VOD review",
+    "focus",
+    "\u0440\u0443\u0441\u0441\u043a\u0438\u0439",
+    "\u0442\u0435\u0440\u043c\u0438\u043d\u043e\u043b\u043e\u0433\u0438\u044f",
+    "aim training fundamentals",
+    "clicking",
+    "tracking",
+    "target switching",
+    "strafe aiming",
+    "benchmarks",
+    "ergonomics",
+    "mouse grip",
+    "FOV",
+    "gaming posture",
+    "desk ergonomics",
+    "RSI prevention",
+    "neutral posture",
+    "lifestyle",
+    "habit formation",
+    "sleep",
+    "exercise",
+    "nutrition basics",
+    "meditation",
+    "journaling",
+    "recovery"
+  ],
+  "name": "aimer-terminology",
+  "skills": "./skills",
+  "version": "0.1.7"
+}
